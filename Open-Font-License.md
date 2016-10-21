@@ -1,6 +1,6 @@
-Copyright (c) 2016, NAVER Corporation (http://www.navercorp.com), with Reserved Font Name D2Coding.
+Copyright (c) 2015, NAVER Corporation (http://www.navercorp.com), with Reserved Font Name D2Coding.
 
-Copyright (c) 2016, NAVER Corporation (http://www.navercorp.com), with Reserved Font Name D2Coding-Bold.
+Copyright (c) 2015, NAVER Corporation (http://www.navercorp.com), with Reserved Font Name D2Coding-Bold.
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 

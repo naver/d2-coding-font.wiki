@@ -71,7 +71,7 @@ U+0041 A      -> glyph A
 U+AC00 가     -> glyph uniAC00
 U+223C ∼      -> glyph similar
 U+301C 〜     -> glyph uni301C   (its own glyph since 1.3.4; it used to share "similar")
-U+000A (LF)   -> nothing         (unmapped after 1.3.4, see below)
+U+000A (LF)   -> nothing         (unmapped since 1.3.5, see below)
 ```
 
 D2 Coding has four subtables:
@@ -94,7 +94,7 @@ share one empty glyph (the tab U+0009 did too until it was unmapped).
 
 U+0001 to U+001F used to point at DOS (code page 437) style pictures: `◙` for the line
 feed, `♂` `♀` `♪` and so on. Some text engines look control characters up, and Keynote drew
-`◙` at the end of every paragraph (issue #93). Since the change after 1.3.4 only U+0000 and
+`◙` at the end of every paragraph (issue #93). Since 1.3.5 only U+0000 and
 U+000D are mapped in that range. The pictures are still in `glyf` with no mapping, so no GID
 moved. fontbakery's `control_chars` check, used for Google Fonts, accepts only U+0000 and
 U+000D.
@@ -152,7 +152,7 @@ HarfBuzz switches `calt` off. Uniscribe does the same. A line such as `<!-- 주�
 shaped as one Hangul run, and then it lost every ligature (issue #73). In Chrome the
 ligatures did apply on such lines, so the specimen page never showed the problem.
 
-Since the change after 1.3.4, the same lookups are registered under both `calt` and `liga`.
+Since 1.3.5, the same lookups are registered under both `calt` and `liga`.
 The Hangul shaper keeps `liga`, so the ligatures apply on those lines too. The cost: to turn
 ligatures off, switch off **both** `calt` and `liga`. VS Code's
 `"editor.fontLigatures": false` does both; CSS `font-variant-ligatures: none` does both.

@@ -41,7 +41,7 @@ terminal 1). So in practice the safe rule is:
 
 ## Current state
 
-Counts of mapped code points in Regular, by class and advance width, after 1.3.4:
+Counts of mapped code points in Regular, by class and advance width, in 1.3.5:
 
 | Class | 500 | 1000 | Notes |
 |---|---|---|---|

@@ -12,12 +12,12 @@ The character is East Asian Wide, so the terminal gives it two columns, but it w
 
 **A strange symbol appears at the end of each line in Keynote or TextEdit.**
 The line feed U+000A was mapped to a DOS style `◙` picture, and these applications draw it.
-The control characters U+0001 to U+001F, except U+000D, were unmapped after 1.3.4 (#93; #89
-is probably the same). Fixed in the next release after 1.3.4.
+The control characters U+0001 to U+001F, except U+000D, are unmapped since 1.3.5 (#93; #89
+is probably the same).
 
 **Ligatures do not appear on a line that contains only Korean and operators.**
 Engines that shape such a line as one Hangul run switch `calt` off. The ligatures are
-registered under `liga` as well since the change after 1.3.4 (#73). See
+registered under `liga` as well since 1.3.5 (#73). See
 [Font file primer](Font-File-Primer#calt-and-liga).
 
 **Bold superscripts and fractions look lighter and smaller than the rest.**
